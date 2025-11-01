@@ -1,0 +1,54 @@
+
+
+  body{
+    width: 80%;
+    margin: auto;
+  }
+  
+  .link{
+    list-style: none;     
+    display: flex;        
+    gap: 10px;
+    padding: 0;           
+    margin: 0;            
+  }
+  
+  .list{
+    border-bottom: 1px solid #000;  /* add a color */
+    color: black;
+    margin-bottom: 20px;
+    color: blue;
+  }
+  
+  .second{
+    border-bottom: 1px solid #000;
+    border-top: 1px solid #000;
+    margin-top: 80px;
+  }
+  
+  .title{
+    color: rgb(164, 135, 135);
+  }
+  
+  .link-2 {
+    color: gray;
+    list-style: none;     
+    display: flex;        
+    gap: 10px;
+    padding: 0;           
+    margin: 0; 
+   
+  }
+  .link-2 li{
+    border: 2px solid black;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+
+  .third{
+    margin-top: 80px;
+    border-top: 1px solid ;
+    border-bottom: 1px solid;
+
+  }
